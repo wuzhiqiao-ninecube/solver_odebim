@@ -1,0 +1,32 @@
+# MATLAB temporary and autosave files
+*.asv
+*.m~
+*.slx.autosave
+*.mlx.autosave
+
+# MATLAB generated folders/files
+slprj/
+simulink_cache.xml
+*.mex*
+*.p
+
+# Test and coverage artifacts
+*.log
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Lingshu/Claude local artifacts
+.claude/
+
+# Reference/support code excluded from this repository
+funfun/
